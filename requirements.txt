@@ -1,0 +1,14 @@
+# HTTP requests
+requests>=2.28.0
+
+# Streamlit UI (Python 3.7 compatible version)
+streamlit>=1.12.0,<1.23.0
+
+# Environment variables (Python 3.7 compatible version)
+python-dotenv>=0.19.0,<1.0.0
+
+# Logging
+loguru>=0.6.0,<0.7.0
+
+# Additional utilities
+pydantic>=1.10.0,<2.0.0
